@@ -1,0 +1,15 @@
+# Python environment
+venv/
+
+# VS Code / temp files
+tmpclaude-*
+
+# Jupyter checkpoint files
+notebooks/.ipynb_checkpoints/
+
+# Bytecode
+__pycache__/
+*.py[cod]
+
+# OS files
+.DS_Store
